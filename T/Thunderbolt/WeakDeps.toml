@@ -1,0 +1,16 @@
+[0]
+CUDA = "052768ef-5323-5732-b1bb-66c8b64840ba"
+
+["0.0.2-0.0.4"]
+GPUArrays = "0c68f7d7-f131-5f86-a1c3-88cf8149b2d7"
+
+["0.0.3-0"]
+AlgebraicMultigrid = "2169fc97-5a83-5252-b627-83903c6c433c"
+FerriteMultigrid = "69a0a054-a29c-4d77-8818-cd7ec12cfcdc"
+
+["0.0.4-0"]
+ModelingToolkit = "961ee093-0014-501f-94e3-6117800e7a78"
+SciCompDSL = "91a8cdf1-4ca6-467b-a780-87fda3fff15e"
+
+["0.0.7-0"]
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
