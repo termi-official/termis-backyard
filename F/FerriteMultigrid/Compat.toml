@@ -30,8 +30,11 @@ FerriteOperators = "0.4"
 ["0.2.2-0"]
 LinearSolve = "3.17.0-5"
 
-["0.2.3-0"]
+["0.2.3-0.2.4"]
 FerriteOperators = "0.4-0.5"
 
 ["0.2.4-0"]
 TimerOutputs = ["0.5", "1"]
+
+["0.2.5-0"]
+FerriteOperators = "0.4-0.6"
